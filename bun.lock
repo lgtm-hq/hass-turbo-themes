@@ -5,7 +5,7 @@
     "": {
       "name": "hass-turbo-themes",
       "dependencies": {
-        "@lgtm-hq/turbo-themes": "0.44.100",
+        "@lgtm-hq/turbo-themes": "0.44.121",
       },
       "devDependencies": {
         "@types/bun": "1.4.5",
@@ -14,7 +14,7 @@
     },
   },
   "packages": {
-    "@lgtm-hq/turbo-themes": ["@lgtm-hq/turbo-themes@0.44.100", "", { "bin": { "turbo-themes": "bin/turbo-themes.js" } }, "sha512-tx7FfAasrRJiouSPvUkMixX+4G0i6yVrupvVshgFOx8XjWtXsY0vIAJxFsS9zl/dWiwHDJfz2DuyuFtg6lqeqg=="],
+    "@lgtm-hq/turbo-themes": ["@lgtm-hq/turbo-themes@0.44.121", "", { "bin": { "turbo-themes": "bin/turbo-themes.js" } }, "sha512-xUMXUKbZYw46xq7FjIOgLI1U7hkhoLguGa7lcJHSWVSC9Kr0GcRHAgUVHHPvKphigGYNEynTx/211/UVHLSMww=="],
 
     "@types/bun": ["@types/bun@1.4.5", "", { "dependencies": { "bun-types": "1.4.5" } }, "sha512-DpgwNI9z0L1S0gtb45QLCWgwCUcMLnsHYMJHQvpNj7erGiCGBvpggltAIeARrtobNMKMuy0UP7i56tKKgwFs/Q=="],
 
