@@ -36,7 +36,6 @@ jobs:
             objects.githubusercontent.com:443
             registry.npmjs.org:443
             bun.sh:443
-            release.bun.sh:443
             release-assets.githubusercontent.com:443
       - name: '📥 Checkout'
         # yamllint disable-line rule:line-length
