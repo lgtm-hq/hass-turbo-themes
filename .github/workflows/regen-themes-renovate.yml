@@ -61,7 +61,6 @@ jobs:
             objects.githubusercontent.com:443
             registry.npmjs.org:443
             bun.sh:443
-            release.bun.sh:443
             release-assets.githubusercontent.com:443
             pipelines.actions.githubusercontent.com:443
             results-receiver.actions.githubusercontent.com:443
