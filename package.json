@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@lgtm-hq/turbo-themes": "0.44.124"
+    "@lgtm-hq/turbo-themes": "0.44.125"
   },
   "devDependencies": {
     "@types/bun": "1.5.0",
